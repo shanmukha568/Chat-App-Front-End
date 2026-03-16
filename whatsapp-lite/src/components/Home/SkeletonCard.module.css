@@ -1,0 +1,9 @@
+.card { display: flex; align-items: center; gap: 0.85rem; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: var(--bg-panel); border: 1px solid var(--border); flex-shrink: 0; }
+.avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--border); flex-shrink: 0; animation: shimmer 1.4s ease-in-out infinite; }
+.lines { flex: 1; display: flex; flex-direction: column; gap: 0.45rem; }
+.line { border-radius: 4px; background: var(--border); animation: shimmer 1.4s ease-in-out infinite; }
+.lineName  { height: 12px; width: 55%; animation-delay: 0.1s; }
+.lineSub   { height: 10px; width: 38%; animation-delay: 0.2s; }
+.lineExtra { height: 10px; width: 65%; animation-delay: 0.3s; }
+.btnPlaceholder { width: 62px; height: 30px; border-radius: var(--radius-sm); background: var(--border); animation: shimmer 1.4s ease-in-out infinite; animation-delay: 0.15s; flex-shrink: 0; }
+@keyframes shimmer { 0%,100% { opacity: 0.4; } 50% { opacity: 0.8; } }

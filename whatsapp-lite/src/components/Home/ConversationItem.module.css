@@ -1,0 +1,19 @@
+.item { display: flex; align-items: center; gap: 0.8rem; width: 100%; padding: 0.7rem 0.9rem; text-align: left; background: var(--bg-panel); border: 1px solid var(--border); border-radius: var(--radius-md); cursor: pointer; transition: background 0.18s, border-color 0.18s, transform 0.15s, box-shadow 0.18s; opacity: 0; animation: slideUp 0.35s ease forwards; }
+.item:hover { background: #253038; border-color: #3a4d57; transform: translateY(-1px); box-shadow: 0 4px 14px rgba(0,0,0,0.22); }
+.item:active { transform: scale(0.99); }
+@keyframes slideUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.avatar { position: relative; width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.9rem; color: #fff; flex-shrink: 0; }
+.avatarImg { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.onlineDot { position: absolute; bottom: 1px; right: 1px; width: 11px; height: 11px; border-radius: 50%; background: #4ade80; border: 2px solid var(--bg-panel); }
+.item:hover .onlineDot { border-color: #253038; }
+.content { flex: 1; min-width: 0; }
+.topRow { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.2rem; }
+.name { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.time { font-size: 0.7rem; color: var(--text-muted); flex-shrink: 0; }
+.bottomRow { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.preview { font-size: 0.8rem; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; }
+.youLabel { color: var(--text-muted); font-weight: 500; }
+.noMsg { font-style: italic; color: var(--text-muted); font-size: 0.775rem; }
+.badge { display: inline-flex; align-items: center; justify-content: center; min-width: 19px; height: 19px; padding: 0 5px; background: var(--primary); color: #fff; font-size: 0.65rem; font-weight: 700; border-radius: 999px; flex-shrink: 0; font-family: var(--font-mono); }
+.arrow { font-size: 1.1rem; color: var(--text-muted); flex-shrink: 0; transition: color 0.18s, transform 0.18s; }
+.item:hover .arrow { color: var(--primary); transform: translateX(2px); }

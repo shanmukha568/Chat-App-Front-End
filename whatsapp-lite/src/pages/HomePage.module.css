@@ -1,0 +1,19 @@
+.page { display: flex; flex-direction: column; min-height: 100vh; background: var(--bg-base); overflow: hidden; }
+
+.ribbon { background: var(--bg-panel); border-bottom: 1px solid var(--border); padding: 0.45rem 1.5rem; flex-shrink: 0; }
+.ribbonInner { display: flex; align-items: center; gap: 1.25rem; max-width: 1400px; margin: 0 auto; }
+.stat { display: flex; align-items: baseline; gap: 0.35rem; }
+.statNum { font-family: var(--font-mono); font-size: 0.9rem; font-weight: 700; color: var(--text-primary); min-width: 18px; }
+.statNum.online { color: #4ade80; }
+.statLabel { font-size: 0.72rem; color: var(--text-muted); }
+.divider { width: 1px; height: 14px; background: var(--border); flex-shrink: 0; }
+
+.main { flex: 1; overflow: hidden; padding: 1.25rem 0; }
+.grid { height: calc(100vh - 58px - 38px - 2.5rem); min-height: 400px; }
+
+@media (max-width: 767px) {
+  .page { overflow: auto; }
+  .main { overflow: visible; padding: 1rem 0 2rem; }
+  .grid { height: auto; }
+  .grid > [class*="col-"] { min-height: 400px; }
+}

@@ -1,0 +1,30 @@
+.container { display: flex; flex-direction: column; flex: 1; min-height: 0; background: var(--bg-chat); }
+.messageArea { flex: 1; overflow-y: auto; overflow-x: hidden; padding: 0.75rem 0; display: flex; flex-direction: column; gap: 0.1rem; background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.02) 1px, transparent 0); background-size: 28px 28px; }
+.scrollAnchor { height: 1px; }
+.loadMoreRow { display: flex; justify-content: center; padding: 0.5rem 1rem 0.25rem; }
+.loadMoreBtn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 1rem; background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 999px; color: var(--text-secondary); font-family: var(--font-body); font-size: 0.75rem; cursor: pointer; transition: background 0.15s, color 0.15s; }
+.loadMoreBtn:hover:not(:disabled) { background: rgba(255,255,255,0.08); color: var(--text-primary); }
+.loadMoreBtn:disabled { cursor: wait; }
+.loadMoreSpinner { display: inline-block; width: 10px; height: 10px; border: 1.5px solid rgba(255,255,255,0.2); border-top-color: var(--primary); border-radius: 50%; animation: spin 0.6s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.typingWrapper { display: flex; padding: 0.35rem 1.25rem; animation: fadeIn 0.2s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+.typingBubble { display: inline-flex; align-items: center; gap: 4px; background: var(--bg-message-in); padding: 0.5rem 0.8rem; border-radius: 18px; border-bottom-left-radius: 4px; }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-muted); animation: bounce 1.2s infinite ease-in-out; }
+.dot:nth-child(1) { animation-delay: 0s; }
+.dot:nth-child(2) { animation-delay: 0.2s; }
+.dot:nth-child(3) { animation-delay: 0.4s; }
+@keyframes bounce { 0%,60%,100% { transform: translateY(0); opacity: 0.4; } 30% { transform: translateY(-4px); opacity: 1; } }
+.centerState { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 0.5rem; flex: 1; padding: 3rem 2rem; min-height: 300px; }
+.stateIcon { font-size: 2.5rem; margin-bottom: 0.25rem; }
+.stateTitle { font-size: 0.95rem; font-weight: 600; color: var(--text-secondary); margin: 0; }
+.stateSub { font-size: 0.8rem; color: var(--text-muted); margin: 0; max-width: 240px; line-height: 1.5; }
+.loadingList { display: flex; flex-direction: column; gap: 0.75rem; padding: 1rem 0.75rem; }
+.skeletonWrapper { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0 0.75rem; }
+.skeletonIn { justify-content: flex-start; }
+.skeletonOut { justify-content: flex-end; }
+.skeletonAvatar { width: 30px; height: 30px; border-radius: 50%; background: var(--border); flex-shrink: 0; animation: shimmer 1.3s ease-in-out infinite; }
+.skeletonBubble { height: 40px; border-radius: 18px; background: var(--border); animation: shimmer 1.3s ease-in-out infinite; }
+.skeletonBubbleIn { width: 160px; border-bottom-left-radius: 4px; animation-delay: 0.1s; }
+.skeletonBubbleOut { width: 120px; border-bottom-right-radius: 4px; animation-delay: 0.2s; }
+@keyframes shimmer { 0%,100% { opacity: 0.35; } 50% { opacity: 0.65; } }

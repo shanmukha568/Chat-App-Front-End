@@ -1,0 +1,2 @@
+.divider { display: flex; align-items: center; justify-content: center; padding: 0.6rem 1rem; margin: 0.25rem 0; }
+.pill { background: rgba(17,27,33,0.75); border: 1px solid var(--border); color: var(--text-muted); font-size: 0.7rem; font-weight: 600; padding: 0.2rem 0.75rem; border-radius: 999px; letter-spacing: 0.3px; backdrop-filter: blur(4px); }

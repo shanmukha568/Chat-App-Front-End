@@ -1,0 +1,19 @@
+.navbar { display: flex; align-items: center; justify-content: space-between; padding: 0 1.5rem; height: 58px; background: var(--bg-panel); border-bottom: 1px solid var(--border); flex-shrink: 0; position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 8px rgba(0,0,0,0.2); }
+.brand { display: flex; align-items: center; gap: 0.45rem; }
+.brandMark { font-size: 1.35rem; line-height: 1; }
+.brandName { font-family: var(--font-mono); font-size: 1rem; font-weight: 700; color: var(--primary); letter-spacing: -0.3px; }
+.controls { display: flex; align-items: center; gap: 0.65rem; }
+.iconBtn { width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--text-secondary); font-size: 1.1rem; transition: background 0.15s, color 0.15s; }
+.iconBtn:hover:not(:disabled) { background: var(--bg-chat); color: var(--text-primary); }
+.iconBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+.refreshIcon { display: inline-block; animation: spin 0.7s linear infinite; line-height: 1; }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.userPill { display: flex; align-items: center; gap: 0.5rem; background: var(--bg-chat); border: 1px solid var(--border); border-radius: 999px; padding: 0.25rem 0.7rem 0.25rem 0.35rem; cursor: pointer; }
+.userPill:hover { border-color: rgba(255,255,255,0.16); }
+.userAvatar { width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 700; color: #fff; flex-shrink: 0; overflow: hidden; }
+.userAvatarImg { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+.userName { font-size: 0.825rem; font-weight: 600; color: var(--text-primary); max-width: 120px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.logoutBtn { display: flex; align-items: center; gap: 0.3rem; padding: 0.38rem 0.75rem; color: var(--text-secondary); border: 1px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.8rem; font-weight: 500; transition: color 0.15s, border-color 0.15s, background 0.15s; }
+.logoutBtn:hover { color: var(--danger); border-color: var(--danger); background: rgba(241,92,109,0.07); }
+.logoutLabel { display: none; }
+@media (min-width: 640px) { .logoutLabel { display: inline; } }

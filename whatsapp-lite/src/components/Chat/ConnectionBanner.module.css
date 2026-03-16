@@ -1,0 +1,7 @@
+.banner { display: flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.3rem 1rem; font-size: 0.75rem; font-weight: 600; animation: slideDown 0.2s ease forwards; }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-100%); } to { opacity: 1; transform: translateY(0); } }
+.offline { background: #2d2d2d; color: var(--text-muted); }
+.back    { background: rgba(0,168,132,0.15); color: var(--primary); }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
+.dotOff { background: var(--text-muted); animation: pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 0.4; transform: scale(1); } 50% { opacity: 1; transform: scale(1.2); } }
